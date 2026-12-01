@@ -1,6 +1,7 @@
-import pygame
 import random
+
 import numpy as np
+import pygame
 
 pygame.init()
 
@@ -146,16 +147,16 @@ class SnakeGame:
         else:
             new_dir = clock_wise[(idx - 1) % 4]
 
-            self.curr_direction = new_dir
+        self.curr_direction = new_dir
 
-            if self.curr_direction == "right":
-                self.direction = [1, 0, 0, 0]
-            elif self.curr_direction == "left":
-                self.direction = [0, 1, 0, 0]
-            elif self.curr_direction == "up":
-                self.direction = [0, 0, 1, 0]
-            elif self.curr_direction == "down":
-                self.direction = [0, 0, 0, 1]
+        if self.curr_direction == "right":
+            self.direction = [1, 0, 0, 0]
+        elif self.curr_direction == "left":
+            self.direction = [0, 1, 0, 0]
+        elif self.curr_direction == "up":
+            self.direction = [0, 0, 1, 0]
+        elif self.curr_direction == "down":
+            self.direction = [0, 0, 0, 1]
         self.head_x = self.head_x + self.direction[0] * self.square_size - self.direction[1] * self.square_size
         self.head_y = self.head_y + self.direction[3] * self.square_size - self.direction[2] * self.square_size    
 
