@@ -1,5 +1,0 @@
-numpy
-torch
-pygame
-matplotlib
-IPython

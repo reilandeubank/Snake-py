@@ -1,5 +1,5 @@
-
-/env
-/__pycache__
-/model
-/model
+/.venv
+/.direnv
+/runs
+__pycache__/
+*.pyc
